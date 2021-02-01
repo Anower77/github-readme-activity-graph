@@ -4,8 +4,8 @@
   "description": "An activity graph to show you github activities (or contribution)",
   "main": "main.js",
   "scripts": {
-    "start": "nodemon src/main.ts",
-    "build": "tsc -p .",
+    "start": "node init && nodemon src/main.ts",
+    "build": "node init && tsc -p .",
     "test": "jest",
     "coverage": "npm test -- --coverage"
   },
@@ -29,6 +29,7 @@
     "express": "^4.17.1",
     "node-chartist": "^1.0.5",
     "nodemon": "^2.0.7",
+    "supertest": "^6.1.3",
     "ts-node": "^9.1.1",
     "typescript": "^4.1.3"
   },
