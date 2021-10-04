@@ -4,8 +4,8 @@
   "description": "An activity graph to show you github activities (or contribution)",
   "main": "main.ts",
   "scripts": {
-    "start": "nodemon src/main.ts",
-    "build": "tsc -p .",
+    "start": "node init && nodemon src/main.ts",
+    "build": "node init && tsc -p .",
     "test": "jest",
     "coverage": "npm test -- --coverage",
     "lint": "eslint \"{src,styles,types,interfaces,__test__}/**/*.ts\" --fix",
